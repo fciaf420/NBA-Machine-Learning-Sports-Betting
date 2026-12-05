@@ -117,7 +117,8 @@ data_url = "https://stats.nba.com/stats/leaguedashteamstats?Conference=&DateFrom
 
     [get-data.2026-27]
         start_date = "2026-10-20"
-        end_date = "2027-6-20"
+        # Collection cutoff through June; not a scheduled Finals date.
+        end_date = "2027-06-30"
         start_year = "2026"
         end_year = "2027"
 
@@ -142,7 +143,7 @@ data_url = "https://stats.nba.com/stats/leaguedashteamstats?Conference=&DateFrom
 
     [get-odds-data.2026-27]
         start_date = "2026-10-20"
-        end_date = "2027-6-20"
+        end_date = "2027-06-30"
         start_year = "2026"
         end_year = "2027"
 
@@ -233,6 +234,6 @@ data_url = "https://stats.nba.com/stats/leaguedashteamstats?Conference=&DateFrom
 
     [create-games.2026-27]
         start_date = "2026-10-20"
-        end_date = "2027-6-20"
+        end_date = "2027-06-30"
         start_year = "2026"
         end_year = "2027"
